@@ -4447,6 +4447,144 @@ You may not pick Logan Grimnar or Ragnar Blackmane for this bonus.</description>
         </infoLink>
       </infoLinks>
     </selectionEntry>
+    <selectionEntry type="model" import="true" name="Cursed Librarian" hidden="false" id="cflb-e7b3-4619-9484-a9a7">
+      <categoryLinks>
+        <categoryLink name="HQ" hidden="false" id="cflb-1241-f46d-d805-58c3" targetId="0d45-9523-cfd8-4efd" primary="true" />
+        <categoryLink name="Space Wolf" hidden="false" id="cflb-9a75-76cb-3b46-e780" targetId="407e-febc-7e2c-0621" primary="false" />
+        <categoryLink name="Character" hidden="false" id="cflb-84c9-619c-bd23-6365" targetId="c918-96c1-1ff1-3df1" primary="false" />
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Psychic Power - Storm Caller" hidden="false" id="cflb-50b6-0eb0-ba42-8019" sortIndex="1">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cflb-432e-6a76-65c4-5892-min" includeChildSelections="false" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cflb-432e-6a76-65c4-5892-max" includeChildSelections="false" />
+          </constraints>
+          <profiles>
+            <profile name="Psychic Power - Storm Caller" typeId="ae70-4738-0161-bec0" typeName="Psychic Power" hidden="false" id="cflb-3585-904b-3c9a-99e2">
+              <characteristics>
+                <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">In the Shooting phase of the Space Wolves turn, the Rune Priest can use his psychic powers to call up a blizzard of psychic energy that can be used to hide friendly troops from the enemy. He may not shoot on the same turn that he calls up the storm. If he successfully uses the power then he can summon the storm either over himself and the unit he is with or over any friendly unit that has a model within 12" of him. This unit counts as being in cover for rules purposes and so will receive a 5+ cover save and will strike first in close combat until the end of the following enemy turn. Units that are protected in this way may assault and, if they do so and the enemy are also in cover, attacks are resolved in order of initiative.
+
+
+If a unit with Storm Caller on it charges an opponent with either frag or plasma grenades, they will strike first as these grenades are of no use when receiving a charge.
+
+
+Storm Caller can be cast on friendly vehicles, which count as being obscured.
+
+
+Remember that cover only counts in the first round of close combat and subsequent attacks will occur in normal order. Weapons that strike last will still strike last.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink import="true" name="Armoury" hidden="false" id="cflb-1176-4d01-aa7c-dae0" type="selectionEntryGroup" targetId="5436-00fc-8e0b-d361" sortIndex="2" />
+        <entryLink import="true" name="Wolf Guard Bodyguard" hidden="false" id="cflb-5f20-559e-5578-cbbe" type="selectionEntry" targetId="1259-68e5-5180-ddcb" />
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="True Grit" id="cflb-c221-6c5f-ae18-2dd0" hidden="false" type="rule" targetId="e516-c268-82d7-433d" />
+        <infoLink name="Wolf Guard Bodyguard" id="cflb-d0ae-aac8-c84e-741d" hidden="false" type="rule" targetId="75df-22ef-dab8-7f56" />
+        <infoLink id="il-cflb-e7b3-4619-9484-a9a7-berserk" name="Berserkers" targetId="cf00-0000-0000-0022" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0012" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-e7b3-4619-9484-a9a7-appar" name="Apparitions" targetId="cf00-0000-0000-0023" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0013" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-e7b3-4619-9484-a9a7-aura" name="Aura of Doom" targetId="cf00-0000-0000-0024" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0014" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-e7b3-4619-9484-a9a7-immol" name="Immolation" targetId="cf00-0000-0000-0025" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0015" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-e7b3-4619-9484-a9a7-augment" name="Augmented Skeleton" targetId="cf00-0000-0000-0026" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0016" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Rune Priest" typeId="556e697423232344415441232323" typeName="Unit" hidden="false" id="cflb-a984-f61b-5dd6-95eb">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="556e6974205479706523232344415441232323">Infantry, Character, Psyker</characteristic>
+            <characteristic name="WS" typeId="5.753232323444154e+23">5</characteristic>
+            <characteristic name="BS" typeId="4.2532323234441546e+23">5</characteristic>
+            <characteristic name="S" typeId="5.323232344415441e+21">4</characteristic>
+            <characteristic name="T" typeId="5.423232344415441e+21">4</characteristic>
+            <characteristic name="W" typeId="5.723232344415441e+21">2</characteristic>
+            <characteristic name="I" typeId="4.923232344415441e+21">5</characteristic>
+            <characteristic name="A" typeId="4.123232344415441e+21">4</characteristic>
+            <characteristic name="LD" typeId="4c4423232344415441232323">9</characteristic>
+            <characteristic name="Sv" typeId="5.361766523232344e+27">3+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
+      </costs>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="cflb-4dce-e07f-0b2d-dfac" includeChildSelections="false" />
+        <constraint id="cflb-max" field="selections" scope="force" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+      </constraints>
+      <infoLinks>
+        <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
+      </infoLinks>
+      <comment>The chapter's normal Librarian with the Cursed Founding psychic power: Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
+      <modifiers>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="10">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0012" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="5">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0013" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="3">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0014" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="3">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0015" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="10">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0016" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
   </selectionEntries>
   <entryLinks>
     <entryLink import="true" name="Dreadnought" hidden="false" id="a7e6-57f4-402a-6ea4" type="selectionEntry" targetId="985e-dda7-9cd9-a782">
@@ -4608,6 +4746,18 @@ You may not pick Logan Grimnar or Ragnar Blackmane for this bonus.</description>
       </modifiers>
       <categoryLinks>
         <categoryLink id="cl-cf00-0000-0000-0033" name="Category" targetId="0d45-9523-cfd8-4efd" hidden="false" primary="true" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="el-cflib" name="Cursed Librarian" targetId="cflb-e7b3-4619-9484-a9a7" type="selectionEntry" hidden="true" import="true" collective="false">
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0001" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="cl-cflib-hq" name="HQ" targetId="0d45-9523-cfd8-4efd" hidden="false" primary="true" />
       </categoryLinks>
     </entryLink>
   </entryLinks>

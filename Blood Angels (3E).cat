@@ -268,6 +268,18 @@
         <categoryLink id="cl-cf00-0000-0000-0033" name="Category" targetId="0d45-9523-cfd8-4efd" hidden="false" primary="true" />
       </categoryLinks>
     </entryLink>
+    <entryLink id="el-cflib" name="Cursed Librarian" targetId="cflb-cd2f-5665-5521-8396" type="selectionEntry" hidden="true" import="true" collective="false">
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0001" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="cl-cflib-hq" name="HQ" targetId="0d45-9523-cfd8-4efd" hidden="false" primary="true" />
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Space Marines (4E)" id="bd75-d8b7-979d-9463" importRootEntries="false" targetId="c99d-b51f-afe5-22cb" />
@@ -3129,6 +3141,200 @@ In addition, any enemy squad within 6" of Dante at the start of that side's turn
           </modifiers>
         </infoLink>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Cursed Librarian" id="cflb-cd2f-5665-5521-8396" hidden="false" import="true" page="28" publicationId="e1e7-bf54-15e0-5ded" sortIndex="3" type="unit">
+      <categoryLinks>
+        <categoryLink name="Character" id="cflb-93db-8eaa-aced-1377" hidden="false" primary="false" targetId="c918-96c1-1ff1-3df1" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Armoury" id="cflb-95aa-73c1-8bc2-c725" hidden="false" import="true" sortIndex="6" targetId="armoury1" type="selectionEntryGroup" />
+        <entryLink name="Force Weapon" id="cflb-fe73-e022-b93d-67c8" hidden="false" import="true" sortIndex="3" targetId="bede-9886-e7e7-1175" type="selectionEntry">
+          <constraints>
+            <constraint id="cflb-d536-4b48-1aae-459a-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1" />
+            <constraint id="cflb-d536-4b48-1aae-459a-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Powers" id="cflb-d9a5-832e-37a6-58c9" hidden="false" import="true" sortIndex="2" targetId="adde-b091-49fb-9791" type="selectionEntryGroup" />
+        <entryLink name="Psychic Hood" id="cflb-dabe-57c2-0ceb-335e" hidden="false" import="true" sortIndex="4" targetId="3ec1-9875-7ae9-0f90" type="selectionEntry" />
+        <entryLink name="Deathwing" id="cflb-c479-7e4d-c310-1485" hidden="false" import="true" sortIndex="5" targetId="1f0e-c351-e783-f25f" type="selectionEntry" />
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="And They Shall Know No Fear" id="cflb-9f76-1d46-a7c7-a631" hidden="false" targetId="8eaf-de62-f965-125b" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0001" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-cd2f-5665-5521-8396-berserk" name="Berserkers" targetId="cf00-0000-0000-0022" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0012" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-cd2f-5665-5521-8396-appar" name="Apparitions" targetId="cf00-0000-0000-0023" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0013" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-cd2f-5665-5521-8396-aura" name="Aura of Doom" targetId="cf00-0000-0000-0024" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0014" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-cd2f-5665-5521-8396-immol" name="Immolation" targetId="cf00-0000-0000-0025" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0015" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink id="il-cflb-cd2f-5665-5521-8396-augment" name="Augmented Skeleton" targetId="cf00-0000-0000-0026" type="rule" hidden="true" import="true">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition field="selections" scope="force" childId="cf00-0000-0000-0016" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="aa3b-b41f-8457-c12f" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1" />
+                <condition childId="9936-1255-bf77-b8fe" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1" />
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="category" type="remove" value="0d45-9523-cfd8-4efd">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="1202-16ac-4bf1-c237" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1" />
+                <condition childId="dfad-a748-913f-6a1f" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1" />
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="10">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0012" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+          <repeats>
+            <repeat field="selections" scope="root-entry" childId="model" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </repeats>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="5">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0013" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+          <repeats>
+            <repeat field="selections" scope="root-entry" childId="model" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </repeats>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="3">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0014" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+          <repeats>
+            <repeat field="selections" scope="root-entry" childId="model" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </repeats>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="3">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0015" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+          <repeats>
+            <repeat field="selections" scope="root-entry" childId="model" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </repeats>
+        </modifier>
+        <modifier field="4deb-313d-6685-f48b" type="increment" value="5">
+          <conditions>
+            <condition field="selections" scope="force" childId="cf00-0000-0000-0016" type="atLeast" value="1" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </conditions>
+          <repeats>
+            <repeat field="selections" scope="root-entry" childId="model" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false" />
+          </repeats>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Chapter Librarian" id="cflb-f124-762c-0058-a5b7" defaultSelectionEntryId="cflb-0e38-7a66-efc1-2f2d" flatten="true" hidden="false" sortIndex="1">
+          <constraints>
+            <constraint id="cflb-1db1-2927-a30d-4c0f-max-min" automatic="true" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1" />
+            <constraint id="cflb-1db1-2927-a30d-4c0f-max-max" automatic="true" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Codicier" id="cflb-0e38-7a66-efc1-2f2d" hidden="false" import="true" sortIndex="1" type="model">
+              <costs>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+              </costs>
+              <profiles>
+                <profile name="Codicier" id="cflb-9b3c-3777-6bbe-27c3" hidden="false" page="28" publicationId="e1e7-bf54-15e0-5ded" typeId="556e697423232344415441232323" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="Unit Type" typeId="556e6974205479706523232344415441232323">Infantry, Character, Psyker</characteristic>
+                    <characteristic name="WS" typeId="5.753232323444154e+23">5</characteristic>
+                    <characteristic name="BS" typeId="4.2532323234441546e+23">5</characteristic>
+                    <characteristic name="S" typeId="5.323232344415441e+21">4</characteristic>
+                    <characteristic name="T" typeId="5.423232344415441e+21">4</characteristic>
+                    <characteristic name="W" typeId="5.723232344415441e+21">2</characteristic>
+                    <characteristic name="I" typeId="4.923232344415441e+21">5</characteristic>
+                    <characteristic name="A" typeId="4.123232344415441e+21">3</characteristic>
+                    <characteristic name="LD" typeId="4c4423232344415441232323">9</characteristic>
+                    <characteristic name="Sv" typeId="5.361766523232344e+27">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Epistolary" id="cflb-b99b-4e21-6176-f480" hidden="false" import="true" sortIndex="2" type="model">
+              <costs>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
+              </costs>
+              <profiles>
+                <profile name="Epistolary" id="cflb-dcca-dba2-7675-7e45" hidden="false" page="28" publicationId="e1e7-bf54-15e0-5ded" typeId="556e697423232344415441232323" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="Unit Type" typeId="556e6974205479706523232344415441232323">Infantry, Character, Psyker</characteristic>
+                    <characteristic name="WS" typeId="5.753232323444154e+23">5</characteristic>
+                    <characteristic name="BS" typeId="4.2532323234441546e+23">5</characteristic>
+                    <characteristic name="S" typeId="5.323232344415441e+21">4</characteristic>
+                    <characteristic name="T" typeId="5.423232344415441e+21">4</characteristic>
+                    <characteristic name="W" typeId="5.723232344415441e+21">3</characteristic>
+                    <characteristic name="I" typeId="4.923232344415441e+21">5</characteristic>
+                    <characteristic name="A" typeId="4.123232344415441e+21">3</characteristic>
+                    <characteristic name="LD" typeId="4c4423232344415441232323">10</characteristic>
+                    <characteristic name="Sv" typeId="5.361766523232344e+27">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <constraints>
+        <constraint id="cflb-max" field="selections" scope="force" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+      </constraints>
+      <infoLinks>
+        <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
+      </infoLinks>
+      <comment>The chapter's normal Librarian with the Cursed Founding psychic power: Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
     </selectionEntry>
   </selectionEntries>
   <sharedRules>

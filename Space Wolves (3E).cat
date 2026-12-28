@@ -4476,6 +4476,18 @@ Remember that cover only counts in the first round of close combat and subsequen
             </profile>
           </profiles>
         </selectionEntry>
+        <selectionEntry id="cflb-howl" name="Howl of the Cursed (replaces Smite)" type="upgrade" hidden="false" import="true" collective="false">
+          <constraints>
+            <constraint id="cflb-howl-min" field="selections" scope="parent" type="min" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+            <constraint id="cflb-howl-max" field="selections" scope="parent" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+          </costs>
+          <infoLinks>
+            <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
+          </infoLinks>
+        </selectionEntry>
       </selectionEntries>
       <entryLinks>
         <entryLink import="true" name="Armoury" hidden="false" id="cflb-1176-4d01-aa7c-dae0" type="selectionEntryGroup" targetId="5436-00fc-8e0b-d361" sortIndex="2" />
@@ -4484,6 +4496,8 @@ Remember that cover only counts in the first round of close combat and subsequen
       <infoLinks>
         <infoLink name="True Grit" id="cflb-c221-6c5f-ae18-2dd0" hidden="false" type="rule" targetId="e516-c268-82d7-433d" />
         <infoLink name="Wolf Guard Bodyguard" id="cflb-d0ae-aac8-c84e-741d" hidden="false" type="rule" targetId="75df-22ef-dab8-7f56" />
+        <infoLink id="il-cflb-rule" name="Cursed Founding Librarian" targetId="cf00-0000-0000-002e" type="rule" hidden="false" import="true" />
+        <infoLink id="il-cflb-illfated" name="Ill-fated" targetId="cf00-0000-0000-0027" type="rule" hidden="false" import="true" />
         <infoLink id="il-cflb-e7b3-4619-9484-a9a7-berserk" name="Berserkers" targetId="cf00-0000-0000-0022" type="rule" hidden="true" import="true">
           <modifiers>
             <modifier field="hidden" type="set" value="false">
@@ -4553,10 +4567,7 @@ Remember that cover only counts in the first round of close combat and subsequen
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="cflb-4dce-e07f-0b2d-dfac" includeChildSelections="false" />
         <constraint id="cflb-max" field="selections" scope="force" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
       </constraints>
-      <infoLinks>
-        <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
-      </infoLinks>
-      <comment>The chapter's normal Librarian with the Cursed Founding psychic power: Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
+      <comment>The chapter's normal Librarian, subject to all Cursed Founding rules; Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
       <modifiers>
         <modifier field="4deb-313d-6685-f48b" type="increment" value="10">
           <conditions>

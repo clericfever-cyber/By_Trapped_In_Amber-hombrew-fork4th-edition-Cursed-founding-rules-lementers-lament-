@@ -2247,6 +2247,8 @@
             </modifier>
           </modifiers>
         </infoLink>
+        <infoLink id="il-cflb-rule" name="Cursed Founding Librarian" targetId="cf00-0000-0000-002e" type="rule" hidden="false" import="true" />
+        <infoLink id="il-cflb-illfated" name="Ill-fated" targetId="cf00-0000-0000-0027" type="rule" hidden="false" import="true" />
         <infoLink id="il-cflb-cd2f-5665-5521-8396-berserk" name="Berserkers" targetId="cf00-0000-0000-0022" type="rule" hidden="true" import="true">
           <modifiers>
             <modifier field="hidden" type="set" value="false">
@@ -2410,10 +2412,21 @@
       <constraints>
         <constraint id="cflb-max" field="selections" scope="force" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
       </constraints>
-      <infoLinks>
-        <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
-      </infoLinks>
-      <comment>The chapter's normal Librarian with the Cursed Founding psychic power: Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
+      <selectionEntries>
+        <selectionEntry id="cflb-howl" name="Howl of the Cursed (replaces Smite)" type="upgrade" hidden="false" import="true" collective="false">
+          <constraints>
+            <constraint id="cflb-howl-min" field="selections" scope="parent" type="min" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+            <constraint id="cflb-howl-max" field="selections" scope="parent" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+          </costs>
+          <infoLinks>
+            <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <comment>The chapter's normal Librarian, subject to all Cursed Founding rules; Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>

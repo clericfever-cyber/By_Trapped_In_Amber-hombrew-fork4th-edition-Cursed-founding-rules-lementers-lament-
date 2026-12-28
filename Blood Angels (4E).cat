@@ -10391,6 +10391,18 @@ Force Weapon once each player turn, rather than being limited as are other Lib
             </profile>
           </profiles>
         </selectionEntry>
+        <selectionEntry id="cflb-howl" name="Howl of the Cursed (replaces Smite)" type="upgrade" hidden="false" import="true" collective="false">
+          <constraints>
+            <constraint id="cflb-howl-min" field="selections" scope="parent" type="min" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+            <constraint id="cflb-howl-max" field="selections" scope="parent" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+          </costs>
+          <infoLinks>
+            <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
+          </infoLinks>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup name="Storm Bolter" id="cflb-2645-dd96-a600-d0f1" hidden="true" sortIndex="1">
@@ -10476,6 +10488,8 @@ Force Weapon once each player turn, rather than being limited as are other Lib
           </modifiers>
         </infoLink>
         <infoLink name="Psyker" id="cflb-bc9d-a567-e3e2-eb7d" hidden="false" type="rule" targetId="cfa5-875e-3f68-8b2b" />
+        <infoLink id="il-cflb-rule" name="Cursed Founding Librarian" targetId="cf00-0000-0000-002e" type="rule" hidden="false" import="true" />
+        <infoLink id="il-cflb-illfated" name="Ill-fated" targetId="cf00-0000-0000-0027" type="rule" hidden="false" import="true" />
         <infoLink id="il-cflb-b3b9-1374-4b38-c80e-berserk" name="Berserkers" targetId="cf00-0000-0000-0022" type="rule" hidden="true" import="true">
           <modifiers>
             <modifier field="hidden" type="set" value="false">
@@ -10542,10 +10556,7 @@ Force Weapon once each player turn, rather than being limited as are other Lib
       <constraints>
         <constraint id="cflb-max" field="selections" scope="force" type="max" value="1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false" />
       </constraints>
-      <infoLinks>
-        <infoLink id="il-cflb-howl" name="Howl of the Cursed" targetId="cf00-0000-0000-0029" type="rule" hidden="false" import="true" />
-      </infoLinks>
-      <comment>The chapter's normal Librarian with the Cursed Founding psychic power: Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
+      <comment>The chapter's normal Librarian, subject to all Cursed Founding rules; Howl of the Cursed replaces Smite (Chapter Approved 2004).</comment>
       <modifiers>
         <modifier field="4deb-313d-6685-f48b" type="increment" value="10">
           <conditions>
@@ -10617,6 +10628,9 @@ Force Weapon once each player turn, rather than being limited as are other Lib
 1 - Berserk Rage! The warriors attack each other in an animalistic fury. Make an armour save for each warrior, removing any who fail. Those removed count as casualties for Victory points. The survivors are at +1 Strength.
 2-5 - All Knights are at +1 Strength and Initiative.
 6 - Created a Monster! Each Knight adds +1 to his Strength, Initiative and Attacks. Unfortunately all Knights that survive the battle will die, so all Knights count as casualties for the purposes of calculating Victory points.</description>
+    </rule>
+    <rule id="cf00-0000-0000-002e" name="Cursed Founding Librarian" hidden="false">
+      <description>This Librarian adheres to all Cursed Founding rules: Ill-fated (no And They Shall Know No Fear, and no deployment via Drop Pods), the chosen Chapter Trait, Limited Resources and Outcasts. He knows Howl of the Cursed, which replaces the Space Marine Librarian's Smite power, at no additional points cost.</description>
     </rule>
     <rule name="Combi Weapons" id="cf3e-e65f-0536-e057-e2d2" hidden="false" page="34" publicationId="a32d-d82d-5f82-b13a">
       <description>These are basically two weapons joined together, giving the wielder a choice of two weapons to fire instead of one. A wielder who is armed with a combi-weapon may choose which of the weapons it is going to use in the shooting phase. The regular weapon may be fired any number of times. but the other weapon may only be fired once per battle. Note that you may not choose to fire both weapons at once.</description>
